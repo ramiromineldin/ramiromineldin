@@ -15,11 +15,11 @@
 
 ### Sobre mí
 
-Estudio Ingeniería en Informática en la UBA y tengo el 86% de la carrera aprobada. Desarrollé sistemas distribuidos en Rust, backends concurrentes en Elixir y, en mi tesis, un modelo de deep learning para imágenes médicas. Estoy **buscando mi primera experiencia** en backend, desarrollo o infraestructura, part-time o full-time.
+Soy estudiante avanzado de Ingeniería en Informática en la UBA. Desarrollé sistemas distribuidos en Rust, backends concurrentes en Elixir y, en mi tesis, un modelo de deep learning para imágenes médicas. Estoy **buscando mi primera experiencia** en backend, desarrollo o infraestructura, part-time o full-time.
 
 ### Formación
 
-- **Ingeniería en Informática · Universidad de Buenos Aires** (egreso estimado: 2027): 194 de 226 créditos aprobados.
+- **Ingeniería en Informática · Universidad de Buenos Aires** (egreso estimado: 2027). Materias aprobadas: Sistemas Operativos, Programación Concurrente, Redes, Base de Datos, Ingeniería de Software y Seguridad Informática, entre otras.
 - **Tesis en curso · Lumbar Lens:** detección de patologías de columna en resonancias magnéticas con deep learning, en un equipo de 4.
 
 ### Proyectos destacados
